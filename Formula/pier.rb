@@ -1,7 +1,7 @@
 class Pier < Formula
   desc "Tmux sidebar dashboard for Claude Code sessions"
   homepage "https://github.com/zkzofn/pier"
-  version "1.4.1"
+  version "1.5.0"
   license "MIT"
 
   depends_on "tmux"
@@ -9,11 +9,11 @@ class Pier < Formula
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/zkzofn/pier/releases/download/v1.4.1/pier_v1.4.1_darwin_arm64.tar.gz"
-      sha256 "8e208816d66c865c667659d3608270f5af99ad0504f7f090ca5ff9dec6df94c1"
+      url "https://github.com/zkzofn/pier/releases/download/v1.5.0/pier_v1.5.0_darwin_arm64.tar.gz"
+      sha256 "e61c0c61deaefa6cd0e82c3673d8474810926bab4a781f6c777178c071b77dc0"
     else
-      url "https://github.com/zkzofn/pier/releases/download/v1.4.1/pier_v1.4.1_darwin_amd64.tar.gz"
-      sha256 "1c0883e108ea41141c55af79c3e891591aa6006bb51b0192d9fd672626788931"
+      url "https://github.com/zkzofn/pier/releases/download/v1.5.0/pier_v1.5.0_darwin_amd64.tar.gz"
+      sha256 "de3d26edfd6a1a22c7fca12ad435876edaed11b18ce28482041981cbbc9ddc9b"
     end
   end
 
